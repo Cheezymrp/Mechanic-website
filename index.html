@@ -6,8 +6,8 @@
     <meta name="theme-color" content="#101a22">
     <meta name="description" content="Pedigo Auto Repair provides straightforward auto maintenance, brake service, and repair estimates. View services and request an appointment.">
     <title>Pedigo Auto Repair | Local Auto Repair</title>
-    <link rel="stylesheet" href="styles.css">
-    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="styles.css?v=20261219">
+    <script src="script.js?v=20261219" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to main content</a>
@@ -16,7 +16,10 @@
         <span class="brand-mark" aria-hidden="true">P</span>
         <span>Pedigo <span class="brand-amp">Auto Repair</span></span>
       </a>
-      <a class="header-cta" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      <nav class="header-nav" aria-label="Main navigation">
+        <a class="work-nav-link" href="#our-work">Our work</a>
+        <a class="header-cta" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+      </nav>
     </header>
 
     <main id="main">
@@ -68,6 +71,44 @@
           <p class="quote-policy"><strong>How estimates are calculated:</strong> The total depends on the parts required for your specific vehicle, plus labor at our $30-per-hour shop rate based on the hours required for the job. I'll provide an estimate before work begins.</p>
         </section>
       </section>
+
+      <section class="work section-wrap" id="our-work" aria-labelledby="work-title">
+        <div class="work-heading">
+          <div>
+            <p class="eyebrow">A LOOK IN THE SHOP</p>
+            <h2 id="work-title">Work worth showing off.</h2>
+          </div>
+          <p>Real jobs, done with care. Cycle through recent photos and videos below.</p>
+        </div>
+        <div class="work-carousel" aria-roledescription="carousel" aria-label="Recent work media">
+          <div class="work-slides" id="work-slides" aria-live="polite">
+            <div class="work-slide is-active" role="group" aria-label="1 of 11"><img class="work-media" src="Media/IMG_20251103_202717020_HDR.jpg" alt="Recent vehicle repair project"></div>
+            <div class="work-slide" role="group" aria-label="2 of 11"><img class="work-media" src="Media/IMG_20260516_140412720_HDR_AE.jpg" alt="Recent vehicle repair project"></div>
+            <div class="work-slide" role="group" aria-label="3 of 11"><img class="work-media" src="Media/IMG_20260516_140416538_HDR_AE.jpg" alt="Recent vehicle repair project"></div>
+            <div class="work-slide" role="group" aria-label="4 of 11"><img class="work-media" src="Media/IMG_20260516_143051472_HDR_AE.jpg" alt="Recent vehicle repair project"></div>
+            <div class="work-slide video-slide" role="group" aria-label="5 of 11"><video class="work-media" src="Media/Snapchat-859967519.mp4" muted loop playsinline preload="metadata" aria-label="Video of recent work"></video></div>
+            <div class="work-slide" role="group" aria-label="6 of 11"><img class="work-media" src="Media/IMG_20260516_143055328_HDR_AE.jpg" alt="Recent vehicle repair project"></div>
+            <div class="work-slide video-slide" role="group" aria-label="7 of 11"><video class="work-media" src="Media/VID_20251104_165524993.mp4" muted loop playsinline preload="metadata" aria-label="Video of recent work"></video></div>
+            <div class="work-slide" role="group" aria-label="8 of 11"><img class="work-media" src="Media/IMG_20260516_143101368_HDR_AE.jpg" alt="Recent vehicle repair project"></div>
+            <div class="work-slide" role="group" aria-label="9 of 11"><img class="work-media" src="Media/IMG_20260516_143108456_HDR_AE.jpg" alt="Recent vehicle repair project"></div>
+            <div class="work-slide" role="group" aria-label="10 of 11"><img class="work-media" src="Media/IMG_20260516_143111178_HDR_AE.jpg" alt="Recent vehicle repair project"></div>
+            <div class="work-slide video-slide" role="group" aria-label="11 of 11"><video class="work-media" src="Media/VID_20251117_223253597.mp4" muted loop playsinline preload="metadata" aria-label="Video of recent work"></video></div>
+          </div>
+          <button class="carousel-arrow carousel-prev" type="button" aria-label="Previous media"><span aria-hidden="true">‹</span></button>
+          <button class="carousel-arrow carousel-next" type="button" aria-label="Next media"><span aria-hidden="true">›</span></button>
+          <div class="carousel-footer">
+            <div class="carousel-dots" id="carousel-dots" aria-label="Choose a slide"></div>
+            <button class="carousel-playback" id="carousel-playback" type="button" aria-label="Pause slideshow"><span aria-hidden="true">Ⅱ</span></button>
+          </div>
+        </div>
+      </section>
+
+      <dialog class="media-lightbox" id="media-lightbox" aria-label="Expanded work media">
+        <button class="lightbox-close" type="button" aria-label="Close enlarged media">×</button>
+        <button class="lightbox-arrow lightbox-prev" type="button" aria-label="Previous media">‹</button>
+        <div class="lightbox-content" id="lightbox-content"></div>
+        <button class="lightbox-arrow lightbox-next" type="button" aria-label="Next media">›</button>
+      </dialog>
 
       <section class="about-band" aria-labelledby="about-title">
         <div class="about-inner">
